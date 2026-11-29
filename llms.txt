@@ -1,0 +1,24 @@
+# SIGA - Sistema Integrado de Gestão Clínica
+
+> Software para psicólogos (Windows) com prontuário eletrônico, agenda e site de agendamento online, documentos psicológicos conforme a Resolução CFP 06/2019, financeiro, transcrição de sessões e inteligência artificial opcional com anonimização. Portátil (roda a partir de um pen drive). Os dados ficam somente no computador do profissional, em banco de dados criptografado com a senha dele. Criado por William Pavan Brioli, psicólogo, Ilha Solteira/SP, Brasil. Idioma: português do Brasil.
+
+## Páginas
+- [Página inicial](https://sigaclinica.com.br/): o que é o SIGA, recursos, segurança, portabilidade, perguntas frequentes e contato
+- [Política de privacidade](https://sigaclinica.com.br/privacidade.html): tratamento de dados, LGPD e uso de dados do Google (backup opcional no Google Drive)
+- [Termos de uso](https://sigaclinica.com.br/termos.html): termos de uso e licença
+
+## Principais recursos
+- Prontuário eletrônico com linha do tempo, adendos e histórico de alterações
+- Agenda com site de agendamento online: o paciente escolhe horário e remarca sozinho; integração opcional com Google Agenda e Meet; lembretes por WhatsApp e e-mail
+- Documentos psicológicos (declaração, atestado, relatório, laudo, parecer) com assinatura eletrônica e QR de verificação
+- Termo de consentimento assinado pelo celular do paciente
+- Biblioteca de 170 técnicas terapêuticas e escalas de rastreamento (SRQ-20, GAD-7, DASS-21, PHQ-9, AUDIT, ASRS-18)
+- Registro de instrumentos de avaliação (Resolução CFP 31/2022) e registro de humor com gráfico
+- IA opcional (começa desligada): roteiro anonimizado; no modo manual nada sai do computador sozinho
+- Transcrição de sessões no computador, sem internet
+- Financeiro com preparação para Recibo Saúde e nota fiscal (a emissão oficial é feita no gov.br ou na prefeitura)
+- Backup criptografado em pasta extra, pen drive ou Google Drive; gravações de áudio nunca vão para a nuvem
+- Perfil da secretária com acesso limitado; chave de recuperação de senha
+
+## Contato
+WhatsApp pelo botão do site; e-mail williambrioli.psi@gmail.com
