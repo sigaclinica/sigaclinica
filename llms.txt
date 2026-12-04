@@ -13,6 +13,7 @@
 - Documentos psicológicos (declaração, atestado, relatório, laudo, parecer) com assinatura eletrônica e QR de verificação
 - Termo de consentimento assinado pelo celular do paciente
 - Biblioteca de 170 técnicas terapêuticas e escalas de rastreamento (SRQ-20, GAD-7, DASS-21, PHQ-9, AUDIT, ASRS-18)
+- Criativos para redes sociais (posts, stories, carrosséis, cartazes) com conferência de trechos sensíveis ao CFP; opcional
 - Registro de instrumentos de avaliação (Resolução CFP 31/2022) e registro de humor com gráfico
 - IA opcional (começa desligada): roteiro anonimizado; no modo manual nada sai do computador sozinho
 - Transcrição de sessões no computador, sem internet
